@@ -8,7 +8,12 @@
     "jest": "^30.4.2",
     "jest-environment-jsdom": "^30.4.1",
     "ts-jest": "^29.4.12",
-    "typescript": "^6.0.3"
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "devDependenciesComments": {
+    "@typescript/native": "See https://kulshekhar.github.io/ts-jest/docs/next/guides/typescript-7",
+    "typescript": "See https://kulshekhar.github.io/ts-jest/docs/next/guides/typescript-7"
   },
   "overrides": {
     "glob": "^15.0.0",
